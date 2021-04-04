@@ -21,4 +21,5 @@ To complete this weeks practical work of creating a child theme, I re-learned so
 
 ### Career/Employability/Learning Insights
 Child themes are the begining of style creation within the WordPress environment and are a valuable entry point for someone who wants to become a WordPress developer and build their foundations.
+
 Using an in browser web editor provides a great way to see changes in real time for web development, from which it is simple to just copy and paste changes or refresh the page to reset changes.
