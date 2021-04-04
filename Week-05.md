@@ -8,7 +8,9 @@ This week was about learning to create child themes for WordPress. To reinforce 
 
 ### Resources/Links
 [WordPress: Building Child Themes](https://www.linkedin.com/learning/wordpress-building-child-themes-3/solution-add-flair?u=2223545)
+
 [Learning Responsive Web Design in the browser](https://www.linkedin.com/learning/learning-responsive-web-design-in-the-browser/welcome?u=2223545)
+
 [w3schools.com](https://www.w3schools.com/css/default.asp)
 
 ### Estimated Hours
