@@ -1,4 +1,4 @@
-Welcome to the CP3402-Weekly-Learning-Journal!
+# Welcome to the CP3402-Weekly-Learning-Journal!
 
 Week 1
 
